@@ -61,9 +61,6 @@ int compareTwo(struct Pair ob1, struct Pair ob2)
     double cal1 = rozrahunok(ob1);
     double cal2 = rozrahunok(ob2);
 
-    // printf("\nЗагальна калорійність 1: %.2lf ккал\n", cal1);
-    // printf("Загальна калорійність 2: %.2lf ккал\n", cal2);
-
     if (cal1 > cal2)
     {
         return 1;
