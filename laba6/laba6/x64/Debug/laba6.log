@@ -1,0 +1,5 @@
+﻿  bubble.cpp
+  laba6.cpp
+C:\Users\vikto\OneDrive\Робочий стіл\oop\laba6\bubble.cpp(8,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Generating Code...
+  laba6.vcxproj -> C:\Users\vikto\OneDrive\Робочий стіл\oop\laba6\x64\Debug\laba6.exe

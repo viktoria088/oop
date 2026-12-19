@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "laba6\\x64\\Debug\\container.obj",
+            "outputs": [
+                "laba6\\x64\\Debug\\container.h.obj.dt.module.json",
+                "laba6\\x64\\Debug\\container.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
